@@ -16,6 +16,7 @@ const page = `<!doctype html>
 <body>
   <main>
     <h1 data-testid="e2e-marker">Base Code E2E</h1>
+    <p>QA stage tabs check</p>
     <p>Test fixture for Base44 Base Code end-to-end tests.</p>
   </main>
 </body>
